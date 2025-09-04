@@ -50,6 +50,35 @@ console.log('setupStatics called');
  // #endregion
 
 // #region callbacks
+
+function listClickCallback(action,index){
+   activeList = index
+    console.log(action,index)
+   
+    switch (action) {
+        case"showList":
+        console.log("vis liste"+index)
+            listItemView()
+            break;
+    
+        default:
+            console.log("ukendt handling")
+            break;
+    }}
+
+    // function newCallback(action,index){
+    //     appState = listView
+    //     console.log(action,index)
+
+    //     switch (action) {
+    //     case"":
+    //     console.log("vis liste"+index)
+    //         listItemView()
+    //         break;
+    //         default:
+    //         console.log("ukendt handling")
+    //         break;
+    //  }} 
 //---------------------------------------------------------------------------------------------------------------------
 //- Callbacks with switch to handle different functions and appState
 //---------------------------------------------------------------------------------------------------------------------
